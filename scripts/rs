@@ -1,0 +1,5 @@
+#!/usr/bin/sh
+export ALL_PROXY=socks5://localhost:7385
+export HTTP_PROXY=socks5://localhost:7385
+export HTTPS_PROXY=socks5://localhost:7385
+dotnet run --no-build --project Content.Server ${@}
